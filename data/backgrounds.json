@@ -1,0 +1,91 @@
+{
+  "backgrounds": [
+    {
+      "src": "../assets/bg_ds1.jpg"
+      ,
+      "sound":"../assets/index1.mp3"
+    },
+    {
+      "src": "../assets/bg_ds2.jpg",
+      "sound":"../assets/index2.mp3"
+    },
+    {
+      "src": "../assets/bg_ds3.webp",
+      "sound":"../assets/index3.mp3"
+    }
+  ],
+  "mainBackground": [
+    {
+        "src": "../assets/main_bg.jpeg",
+        "sound":"../assets/theme_sound.mp3"
+    },
+    {
+        "src": "../assets/main_bg2.jpg",
+        "sound":"../assets/theme_sound2.mp3"
+    },
+    {
+        "src": "../assets/main_bg3.jpg",
+        "sound":"../assets/theme_sound3.mp3"
+    }
+  ],
+  "text":[
+    {
+      "p":"'In the Age of Ancients, the world was unformed, shrouded by fog. A land of gray crags, Archtrees and Everlasting Dragons. But then there was fire, and with fire came disparity. Heat and cold, life and death, and of course, light and dark. Then from the dark, they came, and found the Souls of Lords within the flame. Nito, the first of the dead, the Witch of Izalith, and her Daughters of Chaos, Gwyn, the Lord of Sunlight, and his faithful knights, and the furtive pygmy, so easily forgotten."
+    },
+    {
+      "p":"With the Strength of Lords, they challenged the Dragons. Gwyn's mighty bolts peeled apart their stone scales. The Witches weaved great firestorms. Nito unleashed a miasma of death and disease. And Seath the Scaleless betrayed his own, and the Dragons were no more."
+    },
+    {
+      "p":"Thus began the Age of Fire. But soon, the flames will fade, and only Dark will remain. Even now, there are only embers, and man sees not light, but only endless nights. And amongst the living are seen, carriers of the accursed Darksign."
+    },
+    {
+      "p":"Yes, indeed. The Darksign brands the Undead. And in this land, the Undead are corralled and led to the north, where they are locked away, to await the end of the world. ... This is your fate.'"
+    },
+    {
+      "p":"https://www.youtube.com/embed/ylFzJ3wRgHw"
+    },
+    {
+      "p":"Prepare to die"
+    }
+  ],
+  "text2":[
+    {
+      "p":"Perhaps you've seen it, maybe in a dream. A murky, forgotten land. A place where souls may mend your ailing mind. You will lose everything. Once Branded."
+    },
+    {
+      "p":"The symbol of the curse. An augur of darkness. Your past. Your future. Your very light. None will have meaning, and you won't even care. By then, you'll be something other than human. A thing that feeds on souls. A Hollow."
+    },
+    {
+      "p":"Long ago, in a walled off land, far to the north, a great king built a great kingdom. I believe they called it Drangleic. Perhaps you're familiar. No, how could you be."
+    },
+    {
+      "p":"But one day, you will stand before its decrepit gate. Without really knowing why... Like a moth drawn to a flame. Your wings will burn in anguish. Time after time. For that is your fate. The fate of the cursed."
+    },
+    {
+      "p":"https://www.youtube.com/embed/tKD7QZe3DmM"
+    },
+    {
+      "p":"Go Beyond Death"
+    }
+  ],
+  "text3":[
+    {
+      "p":"Yes, indeed. It is called Lothric, where the transitory lands of the Lords of Cinder converge. In venturing north, the pilgrims discover the truth of the old words."
+    },
+    {
+      "p":"'The fire fades and the lords go without thrones.' When the link of fire is threatened, the bell tolls, unearthing the old Lords of Cinder from their graves. Aldrich, Saint of the Deep."
+    },
+    {
+      "p":"Farron’s Undead Legion, the Abyss Watchers. And the reclusive lord of the Profaned Capital, Yhorm the Giant. Only, in truth…"
+    },
+    {
+      "p":"The Lords will abandon their thrones, and the Unkindled will rise. Nameless, accursed undead, unfit even to be cinder. And so it is. That ash seeketh embers."
+    },
+    {
+      "p":"https://www.youtube.com/embed/_zDZYrIUgKE"
+    },
+    {
+      "p":"Embrace The Darkness"
+    }
+  ]
+}

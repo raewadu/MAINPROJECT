@@ -1,0 +1,85 @@
+@font-face {
+    font-family: "OptimusPrinceps";
+    src: url("../fonts/OptimusPrinceps.ttf") format("truetype");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "OptimusPrinceps";
+    src: url("../fonts/OptimusPrincepsSemiBold.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "TsukushiOldMincho";
+    src: url("../fonts/TsukushiOldMincho.otf") format("opentype");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "TsukushiOldMincho";
+    src: url("../fonts/TsukushiOldMinchoBold.otf") format("opentype");
+    font-weight: bold;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html, body {
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+    background-size: contain;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+    color: #dbd6d6;
+}
+
+.main {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+.left {
+    font-family: "TsukushiOldMincho", sans-serif;
+    font-size: 80px;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+  }
+
+  .right {
+    font-family: "TsukushiOldMincho", sans-serif;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 80px;
+    color: white;
+  }
+
+  .center {
+    font-size: 40px;
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+  }
+
+button {
+  all: unset;
+  cursor: pointer;
+}

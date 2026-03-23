@@ -1,0 +1,34 @@
+@font-face {
+    font-family: "OptimusPrinceps";
+    src: url("../fonts/OptimusPrinceps.ttf") format("truetype");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "OptimusPrinceps";
+    src: url("../fonts/OptimusPrincepsSemiBold.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "TsukushiOldMincho";
+    src: url("../fonts/TsukushiOldMincho.otf") format("opentype");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "TsukushiOldMincho";
+    src: url("../fonts/TsukushiOldMinchoBold.otf") format("opentype");
+    font-weight: bold;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, p, h1, h2 ,h3, button, .btn{
+    font-family: "OptimusPrinceps", serif;
+    
+}
+

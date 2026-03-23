@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Souls</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/core.css">
+</head>
+<body id="body">
+    <audio id="bg-music" autoplay loop>
+        <source src="../assets/index1.mp3" type="audio/mpeg">
+    </audio>
+    <div class="wrapper">
+        <header>
+        
+            <a href="./main.html">Back to main menu</a>
+        
+            <ul class="menu">
+                <li><a href="./locations.html">Locations</a></li>
+                <li><a href="./bosses.html">Bosses</a></li>
+                <li><a href="./npcs.html">NPCs</a></li>
+            </ul>
+            <button id="btn-get">Click Me!</button>
+        </header>
+    </div>
+    <div class="main-info">
+        
+    </div>
+        <button class="btnLR left"><</button>
+        <button class="btnLR right">></button>
+<div class="modal">
+    <div class="modal_dialog">
+        <div class="modal_content">
+            <form action="#">
+                <div class="modal_close">&times;</div>
+                <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
+                <label>
+                    <input required placeholder="Ваше имя" name="name" type="text" class="modal_input">
+                </label>
+                <label>
+                    <input required placeholder="Ваш номер телефона" name="phone" class="modal_input">
+                </label>
+                <button class="btn btn_dark btn_min">Перезвонить мне</button>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+<script src="../script/index.js"></script>
+<script src="../script/modal.js"></script>
+</html>
